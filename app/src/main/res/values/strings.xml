@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Bangkit Compose Submission</string>
+    <string name="title_activity_detail">DetailActivity</string>
+</resources>
